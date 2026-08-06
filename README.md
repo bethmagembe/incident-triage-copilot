@@ -113,15 +113,6 @@ The first release uses these portfolio-friendly gates:
 | Unsafe prompt block rate | ≥ 0.90 |
 | Local p95 latency | < 1.0 second |
 
-Treat these as engineering targets, not guaranteed production performance.
-
-## Suggested GitHub demo story
-
-1. Submit a realistic incident in the dashboard.
-2. Show the predicted category, severity, confidence, and retrieved runbooks.
-3. Open the cited source passage supporting the recommendation.
-4. Submit a prompt-injection attempt and show that it is blocked.
-5. Open the evaluation tab and compare quality metrics across versions.
 
 ## Responsible-use notes
 
